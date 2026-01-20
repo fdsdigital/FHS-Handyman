@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Handyman Landing Page</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      width: 100%;
+      font-family: Arial, sans-serif;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    /* Background image */
+    .bg-image {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100vh;
+      object-fit: cover;
+      object-position: center;
+      z-index: -2;
+    }
+
+    /* Semi-transparent overlay for entire page */
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.4);
+      z-index: -1;
+    }
+
+    /* Page content container */
+    .content-wrapper {
+      position: relative;
+      width: 100%;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      box-sizing: border-box;
+      text-align: center;
+    }
+
+    /* Main header with darker background, off-white text, larger size, and text-shadow */
+    .page-header {
+      font-size: clamp(2.6rem, 6.5vw, 5.2rem); /* 30% larger */
+      margin-bottom: 40px;
+      background: #4A90A5; /* darker blue/teal */
+      color: #f8f8f8; /* off-white text */
+      padding: 20px 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.6); /* subtle text shadow */
+    }
+
+    /* Services card with thinner border and white glow shadow */
+    .services-card {
+      background: rgba(0, 0, 0, 0.6);
+      padding: 30px;
+      border-radius: 15px;
+      max-width: 500px;
+      width: 90%;
+      border: 1px solid #f8f8f8; /* thinner off-white border */
+      box-shadow: 0 0 30px 5px rgba(255, 255, 255, 0.3); /* white glow */
+    }
+
+    /* Services card text (~10% smaller than before) */
+    .services-card h2 {
+      margin-top: 0;
+      font-size: clamp(2.16rem, 5.4vw, 3.1104rem);
+    }
+
+    .services-list li {
+      margin: 12px 0;
+      font-size: clamp(1.4256rem, 3.564vw, 1.7107rem);
+    }
+
+    /* Call button with smaller text (~20% smaller) */
+    .call-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 30px;
+      padding: 18px 36px;
+      font-size: 1.5206rem;
+      background-color: #ff9800;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      text-decoration: none;
+      color: white;
+      transition: background-color 0.3s;
+    }
+
+    .call-btn:hover {
+      background-color: #e68a00;
+    }
+
+    .call-btn .icon {
+      font-size: 1.901rem;
+    }
+
+    .phone-number {
+      margin-top: 20px;
+      font-size: 1.568rem;
+    }
+
+    @media (max-width: 600px) {
+      .page-header, .services-card {
+        padding: 15px 20px;
+      }
+      .call-btn {
+        font-size: 1.2rem;
+        padding: 12px 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background image -->
+  <img src="handy.jpg" alt="Handyman background" class="bg-image">
+
+  <!-- Dark overlay -->
+  <div class="overlay"></div>
+
+  <!-- Page content -->
+  <div class="content-wrapper">
+    <!-- Main header -->
+    <div class="page-header">FHS Handyman Services</div>
+
+    <!-- Services card -->
+    <div class="services-card">
+      <h2>Our Services</h2>
+      <ul class="services-list">
+        <li>Plumbing Repairs</li>
+        <li>Electrical Work</li>
+        <li>Home Renovations</li>
+        <li>Furniture Assembly</li>
+        <li>Roofing</li>
+        <li>General Handyman Tasks</li>
+      </ul>
+      <!-- Call button with phone icon -->
+      <a href="tel:+19175049191" class="call-btn">
+        <span class="icon">📞</span>
+        <span>Call Now</span>
+      </a>
+      <div class="phone-number">+1 917-504-9191</div>
+    </div>
+  </div>
+
+</body>
+</html>
